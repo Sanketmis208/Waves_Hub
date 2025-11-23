@@ -1,0 +1,41 @@
+{
+  "videoNotes": [
+    {
+      "id": "c9546273-2dff-4785-8b36-cb1597b0a3cf",
+      "type": "video",
+      "videoId": "vnIAn4hPU_g",
+      "title": "bluetooth",
+      "content": "nbhvv",
+      "createdAt": "2025-11-21T06:01:36.269Z",
+      "updatedAt": "2025-11-21T06:01:36.269Z"
+    },
+    {
+      "id": "7dc6d6ef-266d-4da1-853f-b57180fdcab8",
+      "type": "video",
+      "videoId": "1I1vxu5qIUM",
+      "title": "bluethooth",
+      "content": "Bluetooth",
+      "createdAt": "2025-11-18T11:55:26.179Z",
+      "updatedAt": "2025-11-18T11:55:26.179Z"
+    },
+    {
+      "id": "2b1767ce-bd55-4f6a-9b08-b3bd7b84034b",
+      "type": "video",
+      "videoId": "1I1vxu5qIUM",
+      "title": "",
+      "content": "HGFYTDTYDYTD",
+      "createdAt": "2025-11-18T11:20:51.003Z",
+      "updatedAt": "2025-11-18T11:20:51.003Z"
+    },
+    {
+      "id": "0e50abb2-8d5b-4f2f-8f21-056db5d17a25",
+      "type": "video",
+      "videoId": "vHUbV_7f_dE",
+      "title": "",
+      "content": "Matlab is very good.",
+      "createdAt": "2025-11-17T19:12:30.808Z",
+      "updatedAt": "2025-11-17T19:12:30.808Z"
+    }
+  ],
+  "topicNotes": []
+}
