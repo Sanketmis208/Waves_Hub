@@ -1,5 +1,7 @@
 {
   "/api/notes/route": "app/api/notes/route.js",
+  "/api/pathways/progress/route": "app/api/pathways/progress/route.js",
+  "/api/pathways/route": "app/api/pathways/route.js",
   "/api/professor/route": "app/api/professor/route.js",
   "/api/top/all/route": "app/api/top/all/route.js",
   "/api/top/week/route": "app/api/top/week/route.js",
