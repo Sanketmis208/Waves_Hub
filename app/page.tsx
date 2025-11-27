@@ -1,7 +1,7 @@
 'use client'
 
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import { Sparkles, Flame, Sliders } from 'lucide-react'
+import { Sparkles, Flame, Sliders, ChevronDown } from 'lucide-react'
 import { Header } from '@/components/header'
 import { VideoGrid } from '@/components/video-grid'
 import { SearchBar } from '@/components/search-bar'
@@ -13,9 +13,16 @@ import type { Video } from '@/types/video'
 import type { VideoSort } from '@/lib/video-service'
 import { SmartFilterPanel, type SmartFilterState } from '@/components/smart-filter-panel'
 import { PathwaysPanel } from '@/components/pathways/pathways-panel'
+import { Collapsible, CollapsibleTrigger, CollapsibleContent } from '@/components/ui/collapsible'
+import { ProfessorSection } from '@/components/professor-section'
+
+// Pagination Configuration
+const INITIAL_DISPLAY_LIMIT = 12
+const LOAD_MORE_INCREMENT = 12
 
 export default function Home() {
   const [videos, setVideos] = useState<Video[]>([])
+  const [displayLimit, setDisplayLimit] = useState(INITIAL_DISPLAY_LIMIT)
   const [weeklyTop, setWeeklyTop] = useState<Video[]>([])
   const [allTimeTop, setAllTimeTop] = useState<Video[]>([])
   const [loading, setLoading] = useState(true)
@@ -36,6 +43,9 @@ export default function Home() {
       try {
         setLoading(true)
         setError(null)
+        // Reset display limit when filters change
+        setDisplayLimit(INITIAL_DISPLAY_LIMIT)
+        
         const params = new URLSearchParams()
         if (searchQuery) params.set('search', searchQuery)
         if (selectedCategory !== 'all') params.set('topic', selectedCategory)
@@ -46,6 +56,7 @@ export default function Home() {
         smartFilters.language.forEach(lang => params.append('language', lang))
         smartFilters.contentType.forEach(type => params.append('contentType', type))
         smartFilters.tags.forEach(tag => params.append('tag', tag))
+        
         const response = await fetch(`/api/videos?${params.toString()}`)
         if (!response.ok) throw new Error('Failed to load videos')
         const data = await response.json()
@@ -81,12 +92,22 @@ export default function Home() {
     loadTop()
   }, [])
 
+  const displayedVideos = useMemo(() => {
+    return videos.slice(0, displayLimit)
+  }, [videos, displayLimit])
+
+  const hasMore = displayedVideos.length < videos.length
+
+  const handleLoadMore = () => {
+    setDisplayLimit(prev => prev + LOAD_MORE_INCREMENT)
+  }
+
   const emptyStateMessage = useMemo(() => {
     if (!searchQuery && selectedCategory === 'all') {
       return 'No videos yet. Try refreshing the feed.'
     }
     if (searchQuery) {
-      return `No matches for “${searchQuery}”. Try another keyword or topic.`
+      return `No matches for "${searchQuery}". Try another keyword or topic.`
     }
     return 'Nothing in this topic yet — try another filter.'
   }, [searchQuery, selectedCategory])
@@ -127,6 +148,26 @@ export default function Home() {
           <CategoryFilter selected={selectedCategory} onSelect={setSelectedCategory} />
         </section>
 
+        <section>
+          <Collapsible defaultOpen={false}>
+            <div className="rounded-2xl border border-border/60 bg-card/50 backdrop-blur-sm">
+              <CollapsibleTrigger className="flex w-full items-center justify-between gap-4 px-6 py-4 text-left transition-colors hover:bg-accent/50 rounded-t-2xl group">
+                <div className="flex items-center gap-2">
+                  <Sparkles className="h-5 w-5 text-primary" />
+                  <h2 className="text-xl font-semibold">Guided skill pathways</h2>
+                </div>
+                <ChevronDown className="h-5 w-5 text-muted-foreground transition-transform duration-200 group-data-[state=open]:rotate-180" />
+              </CollapsibleTrigger>
+              
+              <CollapsibleContent className="data-[state=open]:animate-collapsible-down data-[state=closed]:animate-collapsible-up overflow-hidden">
+                <div className="border-t border-border/60 px-6 py-4">
+                  <PathwaysPanel />
+                </div>
+              </CollapsibleContent>
+            </div>
+          </Collapsible>
+        </section>
+
         <section className="space-y-4">
           <div className="flex items-center gap-2 text-muted-foreground">
             <Sliders className="h-4 w-4 text-primary" />
@@ -150,9 +191,18 @@ export default function Home() {
           </div>
         </section>
 
+        <ProfessorSection />
+
         <section className="space-y-6">
           <div className="flex items-center justify-between">
-            <h2 className="text-2xl font-semibold">Explore Tutorials</h2>
+            <h2 className="text-2xl font-semibold">
+              Explore Tutorials
+              {!loading && videos.length > 0 && (
+                <span className="ml-3 text-base font-normal text-muted-foreground">
+                  Showing {displayedVideos.length} of {videos.length}
+                </span>
+              )}
+            </h2>
             {error && <span className="text-sm text-destructive">{error}</span>}
           </div>
 
@@ -198,11 +248,36 @@ export default function Home() {
               )}
             </div>
           ) : (
-            <VideoGrid>
-              {videos.map(video => (
-                <VideoCard key={video.id} video={video} />
-              ))}
-            </VideoGrid>
+            <>
+              <VideoGrid>
+                {displayedVideos.map(video => (
+                  <VideoCard key={video.id} video={video} />
+                ))}
+              </VideoGrid>
+
+              {/* Load More Button */}
+              {hasMore && (
+                <div className="flex justify-center pt-6">
+                  <button
+                    onClick={handleLoadMore}
+                    className="flex items-center gap-2 rounded-full border-2 border-primary bg-background px-6 py-3 font-semibold text-primary transition-all hover:bg-primary hover:text-white"
+                  >
+                    Load More Videos
+                    <ChevronDown className="h-5 w-5" />
+                  </button>
+                </div>
+              )}
+
+              {/* End Message */}
+              {!hasMore && videos.length > INITIAL_DISPLAY_LIMIT && (
+                <div className="flex justify-center pt-6">
+                  <div className="inline-flex items-center gap-2 rounded-full bg-primary/10 px-4 py-2 text-sm font-semibold text-primary">
+                    <Sparkles className="h-4 w-4" />
+                    You've reached the end! All {videos.length} videos loaded.
+                  </div>
+                </div>
+              )}
+            </>
           )}
         </section>
 
@@ -213,14 +288,6 @@ export default function Home() {
               <VideoCard key={video.id} video={video} />
             ))}
           </div>
-        </section>
-
-        <section className="space-y-4">
-          <div className="flex items-center gap-2 text-primary">
-            <Sparkles className="h-5 w-5" />
-            <h2 className="text-2xl font-semibold">Guided skill pathways</h2>
-          </div>
-          <PathwaysPanel />
         </section>
       </div>
     </main>

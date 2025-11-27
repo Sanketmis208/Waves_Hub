@@ -36,4 +36,3 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ error: error.message ?? 'Failed to update progress' }, { status })
   }
 }
-

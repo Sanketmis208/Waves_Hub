@@ -1,0 +1,733 @@
+[00:00:00.453] Server  LOG      ✓ Ready in 292ms
+[00:00:06.512] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:06.657] Server  LOG     [videos] Starting YouTube fetch with 17 "search queries"
+[00:00:06.658] Server  LOG     [videos] Searching for: "wireless communication basics"
+[00:00:06.681] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:00:06.681] Server  LOG     [videos] Starting YouTube fetch with 17 "search queries"
+[00:00:06.681] Server  LOG     [videos] Searching for: "wireless communication basics"
+[00:00:06.692] Server  LOG     [videos] Starting YouTube fetch with 17 "search queries"
+[00:00:06.692] Server  LOG     [videos] Searching for: "wireless communication basics"
+[00:00:06.693] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:06.693] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:06.693] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764255215487}
+[00:00:06.698] Server  LOG     [videos] Found 10 "videos for:" "wireless communication basics"
+[00:00:06.698] Server  LOG     [videos] Found 10 "videos for:" "wireless communication basics"
+[00:00:06.699] Server  LOG     [videos] Found 10 "videos for:" "wireless communication basics"
+[00:00:06.703] Server  LOG     [videos] Searching for: "wireless communication fundamentals"
+[00:00:06.704] Server  LOG     [videos] Searching for: "wireless communication fundamentals"
+[00:00:06.704] Server  LOG     [videos] Searching for: "wireless communication fundamentals"
+[00:00:06.705] Server  LOG     [videos] Found 10 "videos for:" "wireless communication fundamentals"
+[00:00:06.705] Server  LOG     [videos] Found 10 "videos for:" "wireless communication fundamentals"
+[00:00:06.706] Server  LOG     [videos] Found 10 "videos for:" "wireless communication fundamentals"
+[00:00:06.707] Server  LOG     [videos] Searching for: "rf basics tutorial"
+[00:00:06.708] Server  LOG     [videos] Searching for: "rf basics tutorial"
+[00:00:06.708] Server  LOG     [videos] Searching for: "rf basics tutorial"
+[00:00:06.709] Server  LOG     [videos] Found 10 "videos for:" "rf basics tutorial"
+[00:00:06.709] Server  LOG     [videos] Found 10 "videos for:" "rf basics tutorial"
+[00:00:06.710] Server  LOG     [videos] Found 10 "videos for:" "rf basics tutorial"
+[00:00:06.711] Server  LOG     [videos] Searching for: "5G tutorial"
+[00:00:06.711] Server  LOG     [videos] Searching for: "5G tutorial"
+[00:00:06.712] Server  LOG     [videos] Searching for: "5G tutorial"
+[00:00:06.713] Server  LOG     [videos] Found 10 "videos for:" "5G tutorial"
+[00:00:06.713] Server  LOG     [videos] Found 10 "videos for:" "5G tutorial"
+[00:00:06.713] Server  LOG     [videos] Found 10 "videos for:" "5G tutorial"
+[00:00:06.714] Server  LOG     [videos] Searching for: "massive mimo"
+[00:00:06.715] Server  LOG     [videos] Searching for: "massive mimo"
+[00:00:06.716] Server  LOG     [videos] Searching for: "massive mimo"
+[00:00:06.717] Server  LOG     [videos] Found 10 "videos for:" "massive mimo"
+[00:00:06.717] Server  LOG     [videos] Found 10 "videos for:" "massive mimo"
+[00:00:06.717] Server  LOG     [videos] Found 10 "videos for:" "massive mimo"
+[00:00:06.719] Server  LOG     [videos] Searching for: "lte advanced pro"
+[00:00:06.719] Server  LOG     [videos] Searching for: "lte advanced pro"
+[00:00:06.720] Server  LOG     [videos] Searching for: "lte advanced pro"
+[00:00:06.720] Server  LOG     [videos] Found 10 "videos for:" "lte advanced pro"
+[00:00:06.721] Server  LOG     [videos] Found 10 "videos for:" "lte advanced pro"
+[00:00:06.721] Server  LOG     [videos] Found 10 "videos for:" "lte advanced pro"
+[00:00:06.722] Server  LOG     [videos] Searching for: "6g research tutorial"
+[00:00:06.722] Server  LOG     [videos] Searching for: "6g research tutorial"
+[00:00:06.723] Server  LOG     [videos] Searching for: "6g research tutorial"
+[00:00:06.723] Server  LOG     [videos] Found 10 "videos for:" "6g research tutorial"
+[00:00:06.724] Server  LOG     [videos] Found 10 "videos for:" "6g research tutorial"
+[00:00:06.724] Server  LOG     [videos] Found 10 "videos for:" "6g research tutorial"
+[00:00:06.725] Server  LOG     [videos] Searching for: "satellite communication tutorial"
+[00:00:06.726] Server  LOG     [videos] Searching for: "satellite communication tutorial"
+[00:00:06.726] Server  LOG     [videos] Searching for: "satellite communication tutorial"
+[00:00:06.727] Server  LOG     [videos] Found 10 "videos for:" "satellite communication tutorial"
+[00:00:06.728] Server  LOG     [videos] Found 10 "videos for:" "satellite communication tutorial"
+[00:00:06.728] Server  LOG     [videos] Found 10 "videos for:" "satellite communication tutorial"
+[00:00:06.729] Server  LOG     [videos] Searching for: "satellite link design"
+[00:00:06.730] Server  LOG     [videos] Searching for: "satellite link design"
+[00:00:06.730] Server  LOG     [videos] Searching for: "satellite link design"
+[00:00:06.731] Server  LOG     [videos] Found 10 "videos for:" "satellite link design"
+[00:00:06.731] Server  LOG     [videos] Found 10 "videos for:" "satellite link design"
+[00:00:06.731] Server  LOG     [videos] Found 10 "videos for:" "satellite link design"
+[00:00:06.732] Server  LOG     [videos] Searching for: "earth station design"
+[00:00:06.733] Server  LOG     [videos] Searching for: "earth station design"
+[00:00:06.733] Server  LOG     [videos] Searching for: "earth station design"
+[00:00:06.734] Server  LOG     [videos] Found 10 "videos for:" "earth station design"
+[00:00:06.734] Server  LOG     [videos] Found 10 "videos for:" "earth station design"
+[00:00:06.735] Server  LOG     [videos] Found 10 "videos for:" "earth station design"
+[00:00:06.736] Server  LOG     [videos] Searching for: "antenna design tutorial"
+[00:00:06.736] Server  LOG     [videos] Searching for: "antenna design tutorial"
+[00:00:06.737] Server  LOG     [videos] Searching for: "antenna design tutorial"
+[00:00:06.738] Server  LOG     [videos] Found 10 "videos for:" "antenna design tutorial"
+[00:00:06.738] Server  LOG     [videos] Found 10 "videos for:" "antenna design tutorial"
+[00:00:06.738] Server  LOG     [videos] Found 10 "videos for:" "antenna design tutorial"
+[00:00:06.739] Server  LOG     [videos] Searching for: "rf engineering basics"
+[00:00:06.740] Server  LOG     [videos] Searching for: "rf engineering basics"
+[00:00:06.740] Server  LOG     [videos] Searching for: "rf engineering basics"
+[00:00:06.741] Server  LOG     [videos] Found 10 "videos for:" "rf engineering basics"
+[00:00:06.741] Server  LOG     [videos] Found 10 "videos for:" "rf engineering basics"
+[00:00:06.741] Server  LOG     [videos] Found 10 "videos for:" "rf engineering basics"
+[00:00:06.743] Server  LOG     [videos] Searching for: "rf matching network"
+[00:00:06.743] Server  LOG     [videos] Searching for: "rf matching network"
+[00:00:06.744] Server  LOG     [videos] Searching for: "rf matching network"
+[00:00:06.744] Server  LOG     [videos] Found 10 "videos for:" "rf matching network"
+[00:00:06.745] Server  LOG     [videos] Found 10 "videos for:" "rf matching network"
+[00:00:06.746] Server  LOG     [videos] Found 10 "videos for:" "rf matching network"
+[00:00:06.747] Server  LOG     [videos] Searching for: "iot wireless tutorial"
+[00:00:06.747] Server  LOG     [videos] Searching for: "iot wireless tutorial"
+[00:00:06.747] Server  LOG     [videos] Searching for: "iot wireless tutorial"
+[00:00:06.748] Server  LOG     [videos] Found 10 "videos for:" "iot wireless tutorial"
+[00:00:06.749] Server  LOG     [videos] Found 10 "videos for:" "iot wireless tutorial"
+[00:00:06.749] Server  LOG     [videos] Found 10 "videos for:" "iot wireless tutorial"
+[00:00:06.750] Server  LOG     [videos] Searching for: "bluetooth mesh"
+[00:00:06.751] Server  LOG     [videos] Searching for: "bluetooth mesh"
+[00:00:06.751] Server  LOG     [videos] Searching for: "bluetooth mesh"
+[00:00:06.752] Server  LOG     [videos] Found 10 "videos for:" "bluetooth mesh"
+[00:00:06.752] Server  LOG     [videos] Found 10 "videos for:" "bluetooth mesh"
+[00:00:06.752] Server  LOG     [videos] Found 10 "videos for:" "bluetooth mesh"
+[00:00:06.753] Server  LOG     [videos] Searching for: "lorawan basics"
+[00:00:06.754] Server  LOG     [videos] Searching for: "lorawan basics"
+[00:00:06.754] Server  LOG     [videos] Searching for: "lorawan basics"
+[00:00:06.755] Server  LOG     [videos] Found 10 "videos for:" "lorawan basics"
+[00:00:06.756] Server  LOG     [videos] Found 10 "videos for:" "lorawan basics"
+[00:00:06.756] Server  LOG     [videos] Found 10 "videos for:" "lorawan basics"
+[00:00:06.757] Server  LOG     [videos] Searching for: "zigbee vs thread"
+[00:00:06.758] Server  LOG     [videos] Searching for: "zigbee vs thread"
+[00:00:06.758] Server  LOG     [videos] Searching for: "zigbee vs thread"
+[00:00:06.759] Server  LOG     [videos] Found 10 "videos for:" "zigbee vs thread"
+[00:00:06.759] Server  LOG     [videos] Found 10 "videos for:" "zigbee vs thread"
+[00:00:06.759] Server  LOG     [videos] Found 10 "videos for:" "zigbee vs thread"
+[00:00:06.761] Server  LOG     [videos] Total unique videos fetched: 157
+[00:00:06.762] Server  LOG     [videos] Total unique videos fetched: 157
+[00:00:06.764] Server  LOG     [videos] Total unique videos fetched: 157
+[00:00:06.764] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:00:16.293] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:16.319] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:00:16.320] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:00:16.475] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:16.475] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:16.475] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764255225261}
+[00:00:16.475] Browser WARN    Image with src "https://i.ytimg.com/vi/9wsSs_AKcjk/hqdefault.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:00:27.704] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:27.731] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:00:27.731] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:00:27.886] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:27.886] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:27.886] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764255236671}
+[00:00:27.886] Browser WARN    Image with src "https://i.ytimg.com/vi/9wsSs_AKcjk/hqdefault.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:02:02.351] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:02.400] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:02:02.400] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:02:02.531] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:02.531] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:02.531] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764255331356}
+[00:02:12.535] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/video/1I1vxu5qIUM color: rgb(120, 120, 120) color: inherit {"dp":"/video/[videoId]","o":"http://localhost:3000/video/1I1vxu5qIUM","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764255341369}
+[00:02:12.840] Server  LOG     [api/videos/:id] Fetching video: "1I1vxu5qIUM"
+[00:02:12.841] Server  LOG     [api/videos/:id] Total videos in cache: 157
+[00:02:12.841] Server  LOG     [api/videos/:id] Video found in cache: "How does Bluetooth Work?"
+[00:02:12.845] Server  LOG     [api/videos/:id] Fetching video: "1I1vxu5qIUM"
+[00:02:12.845] Server  LOG     [api/videos/:id] Total videos in cache: 157
+[00:02:12.845] Server  LOG     [api/videos/:id] Video found in cache: "How does Bluetooth Work?"
+[00:02:15.007] Browser LOG     [video] Summary already exists
+[00:02:21.399] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:02:21.399] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:02:21.415] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:02:21.415] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:02:21.522] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764255350310}
+[00:02:22.465] Server  LOG     [api/videos/:id] Fetching video: "FVmTooGICNc"
+[00:02:22.466] Server  LOG     [api/videos/:id] Total videos in cache: 157
+[00:02:22.466] Server  LOG     [api/videos/:id] Video found in cache: "What is RF?  Basic Training and Fundamental Properties"
+[00:02:22.471] Server  LOG     [api/videos/:id] Fetching video: "FVmTooGICNc"
+[00:02:22.471] Server  LOG     [api/videos/:id] Total videos in cache: 157
+[00:02:22.471] Server  LOG     [api/videos/:id] Video found in cache: "What is RF?  Basic Training and Fundamental Properties"
+[00:02:22.558] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/video/FVmTooGICNc color: rgb(120, 120, 120) color: inherit {"dp":"/video/[videoId]","o":"http://localhost:3000/video/FVmTooGICNc","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764255351391}
+[00:02:24.625] Browser LOG     [video] Summary already exists
+[00:02:28.805] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:02:28.808] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:02:28.823] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:02:28.823] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:02:28.931] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764255357719}
+[00:02:49.703] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:49.773] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:02:49.773] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:02:49.893] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:49.893] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:49.893] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764255378719}
+[00:02:49.994] Browser WARN    Image with src "https://i.ytimg.com/vi/kxLcwIMYmr0/hqdefault.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:02:52.621] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:52.668] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:02:52.668] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:02:52.748] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:52.748] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:52.748] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764255381627}
+[00:02:53.136] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:53.410] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:53.568] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:53.949] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:54.090] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:54.440] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:54.489] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:02:54.489] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:02:54.733] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:54.864] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:54.924] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:02:54.925] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:02:55.326] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:55.453] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:55.616] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:55.793] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:55.909] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:55.956] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:02:55.956] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:02:56.272] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:56.315] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:02:56.315] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:02:56.446] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:56.446] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:56.446] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764255385273}
+[00:02:56.550] Browser WARN    Image with src "https://i.ytimg.com/vi/kxLcwIMYmr0/hqdefault.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:08:34.665] Server  LOG        Reload env: .env.local
+[00:08:45.205] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:08:45.282] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:08:45.283] Server  LOG     [videos] Starting YouTube fetch with 17 "search queries"
+[00:08:45.283] Server  LOG     [videos] Searching for: "wireless communication basics"
+[00:08:45.284] Server  LOG     [videos] Found 10 "videos for:" "wireless communication basics"
+[00:08:45.307] Server  LOG     [videos] Searching for: "wireless communication fundamentals"
+[00:08:45.307] Server  LOG     [videos] Found 10 "videos for:" "wireless communication fundamentals"
+[00:08:45.308] Server  LOG     [videos] Searching for: "rf basics tutorial"
+[00:08:45.308] Server  LOG     [videos] Found 10 "videos for:" "rf basics tutorial"
+[00:08:45.308] Server  LOG     [videos] Searching for: "5G tutorial"
+[00:08:45.309] Server  LOG     [videos] Found 10 "videos for:" "5G tutorial"
+[00:08:45.309] Server  LOG     [videos] Searching for: "massive mimo"
+[00:08:45.309] Server  LOG     [videos] Found 10 "videos for:" "massive mimo"
+[00:08:45.309] Server  LOG     [videos] Searching for: "lte advanced pro"
+[00:08:45.310] Server  LOG     [videos] Found 10 "videos for:" "lte advanced pro"
+[00:08:45.310] Server  LOG     [videos] Searching for: "6g research tutorial"
+[00:08:45.310] Server  LOG     [videos] Found 10 "videos for:" "6g research tutorial"
+[00:08:45.311] Server  LOG     [videos] Searching for: "satellite communication tutorial"
+[00:08:45.311] Server  LOG     [videos] Found 10 "videos for:" "satellite communication tutorial"
+[00:08:45.311] Server  LOG     [videos] Searching for: "satellite link design"
+[00:08:45.311] Server  LOG     [videos] Found 10 "videos for:" "satellite link design"
+[00:08:45.312] Server  LOG     [videos] Searching for: "earth station design"
+[00:08:45.312] Server  LOG     [videos] Found 10 "videos for:" "earth station design"
+[00:08:45.312] Server  LOG     [videos] Searching for: "antenna design tutorial"
+[00:08:45.312] Server  LOG     [videos] Found 10 "videos for:" "antenna design tutorial"
+[00:08:45.313] Server  LOG     [videos] Searching for: "rf engineering basics"
+[00:08:45.313] Server  LOG     [videos] Found 10 "videos for:" "rf engineering basics"
+[00:08:45.313] Server  LOG     [videos] Searching for: "rf matching network"
+[00:08:45.314] Server  LOG     [videos] Found 10 "videos for:" "rf matching network"
+[00:08:45.314] Server  LOG     [videos] Searching for: "iot wireless tutorial"
+[00:08:45.314] Server  LOG     [videos] Found 10 "videos for:" "iot wireless tutorial"
+[00:08:45.315] Server  LOG     [videos] Searching for: "bluetooth mesh"
+[00:08:45.315] Server  LOG     [videos] Found 10 "videos for:" "bluetooth mesh"
+[00:08:45.315] Server  LOG     [videos] Searching for: "lorawan basics"
+[00:08:45.316] Server  LOG     [videos] Found 10 "videos for:" "lorawan basics"
+[00:08:45.317] Server  LOG     [videos] Searching for: "zigbee vs thread"
+[00:08:45.318] Server  LOG     [videos] Found 10 "videos for:" "zigbee vs thread"
+[00:08:45.318] Server  LOG     [videos] Total unique videos fetched: 157
+[00:08:45.318] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:08:45.336] Server  LOG     [videos] Starting YouTube fetch with 17 "search queries"
+[00:08:45.336] Server  LOG     [videos] Searching for: "wireless communication basics"
+[00:08:45.336] Server  LOG     [videos] Found 10 "videos for:" "wireless communication basics"
+[00:08:45.340] Server  LOG     [videos] Searching for: "wireless communication fundamentals"
+[00:08:45.341] Server  LOG     [videos] Found 10 "videos for:" "wireless communication fundamentals"
+[00:08:45.341] Server  LOG     [videos] Searching for: "rf basics tutorial"
+[00:08:45.342] Server  LOG     [videos] Found 10 "videos for:" "rf basics tutorial"
+[00:08:45.342] Server  LOG     [videos] Searching for: "5G tutorial"
+[00:08:45.342] Server  LOG     [videos] Found 10 "videos for:" "5G tutorial"
+[00:08:45.343] Server  LOG     [videos] Searching for: "massive mimo"
+[00:08:45.344] Server  LOG     [videos] Found 10 "videos for:" "massive mimo"
+[00:08:45.344] Server  LOG     [videos] Searching for: "lte advanced pro"
+[00:08:45.345] Server  LOG     [videos] Found 10 "videos for:" "lte advanced pro"
+[00:08:45.345] Server  LOG     [videos] Searching for: "6g research tutorial"
+[00:08:45.345] Server  LOG     [videos] Found 10 "videos for:" "6g research tutorial"
+[00:08:45.346] Server  LOG     [videos] Searching for: "satellite communication tutorial"
+[00:08:45.346] Server  LOG     [videos] Found 10 "videos for:" "satellite communication tutorial"
+[00:08:45.346] Server  LOG     [videos] Searching for: "satellite link design"
+[00:08:45.347] Server  LOG     [videos] Found 10 "videos for:" "satellite link design"
+[00:08:45.347] Server  LOG     [videos] Searching for: "earth station design"
+[00:08:45.347] Server  LOG     [videos] Found 10 "videos for:" "earth station design"
+[00:08:45.348] Server  LOG     [videos] Searching for: "antenna design tutorial"
+[00:08:45.348] Server  LOG     [videos] Found 10 "videos for:" "antenna design tutorial"
+[00:08:45.349] Server  LOG     [videos] Searching for: "rf engineering basics"
+[00:08:45.349] Server  LOG     [videos] Found 10 "videos for:" "rf engineering basics"
+[00:08:45.349] Server  LOG     [videos] Searching for: "rf matching network"
+[00:08:45.349] Server  LOG     [videos] Found 10 "videos for:" "rf matching network"
+[00:08:45.350] Server  LOG     [videos] Searching for: "iot wireless tutorial"
+[00:08:45.350] Server  LOG     [videos] Found 10 "videos for:" "iot wireless tutorial"
+[00:08:45.350] Server  LOG     [videos] Searching for: "bluetooth mesh"
+[00:08:45.351] Server  LOG     [videos] Found 10 "videos for:" "bluetooth mesh"
+[00:08:45.351] Server  LOG     [videos] Searching for: "lorawan basics"
+[00:08:45.351] Server  LOG     [videos] Found 10 "videos for:" "lorawan basics"
+[00:08:45.352] Server  LOG     [videos] Searching for: "zigbee vs thread"
+[00:08:45.352] Server  LOG     [videos] Found 10 "videos for:" "zigbee vs thread"
+[00:08:45.352] Server  LOG     [videos] Total unique videos fetched: 157
+[00:08:45.422] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:08:45.422] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:08:45.423] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764255734099}
+[00:08:46.405] Browser ERROR   uncaughtError: TypeError: Cannot read properties of undefined (reading 'title')
+[00:09:19.154] Server  LOG        Reload env: .env.local
+[00:09:19.374] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:19.507] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:09:19.507] Server  LOG     [videos] Starting YouTube fetch with 17 "search queries"
+[00:09:19.507] Server  LOG     [videos] Searching for: "wireless communication basics"
+[00:09:19.508] Server  LOG     [videos] Found 10 "videos for:" "wireless communication basics"
+[00:09:19.524] Server  LOG     [videos] Starting YouTube fetch with 17 "search queries"
+[00:09:19.524] Server  LOG     [videos] Searching for: "wireless communication basics"
+[00:09:19.525] Server  LOG     [videos] Found 10 "videos for:" "wireless communication basics"
+[00:09:19.543] Server  LOG     [videos] Starting YouTube fetch with 17 "search queries"
+[00:09:19.543] Server  LOG     [videos] Searching for: "wireless communication basics"
+[00:09:19.544] Server  LOG     [videos] Found 10 "videos for:" "wireless communication basics"
+[00:09:19.547] Server  LOG     [videos] Searching for: "wireless communication fundamentals"
+[00:09:19.547] Server  LOG     [videos] Found 10 "videos for:" "wireless communication fundamentals"
+[00:09:19.548] Server  LOG     [videos] Searching for: "rf basics tutorial"
+[00:09:19.548] Server  LOG     [videos] Found 10 "videos for:" "rf basics tutorial"
+[00:09:19.548] Server  LOG     [videos] Searching for: "5G tutorial"
+[00:09:19.549] Server  LOG     [videos] Found 10 "videos for:" "5G tutorial"
+[00:09:19.549] Server  LOG     [videos] Searching for: "massive mimo"
+[00:09:19.549] Server  LOG     [videos] Found 10 "videos for:" "massive mimo"
+[00:09:19.550] Server  LOG     [videos] Searching for: "lte advanced pro"
+[00:09:19.550] Server  LOG     [videos] Found 10 "videos for:" "lte advanced pro"
+[00:09:19.550] Server  LOG     [videos] Searching for: "6g research tutorial"
+[00:09:19.550] Server  LOG     [videos] Found 10 "videos for:" "6g research tutorial"
+[00:09:19.551] Server  LOG     [videos] Searching for: "satellite communication tutorial"
+[00:09:19.551] Server  LOG     [videos] Found 10 "videos for:" "satellite communication tutorial"
+[00:09:19.551] Server  LOG     [videos] Searching for: "satellite link design"
+[00:09:19.551] Server  LOG     [videos] Found 10 "videos for:" "satellite link design"
+[00:09:19.551] Server  LOG     [videos] Searching for: "earth station design"
+[00:09:19.552] Server  LOG     [videos] Found 10 "videos for:" "earth station design"
+[00:09:19.552] Server  LOG     [videos] Searching for: "antenna design tutorial"
+[00:09:19.552] Server  LOG     [videos] Found 10 "videos for:" "antenna design tutorial"
+[00:09:19.553] Server  LOG     [videos] Searching for: "rf engineering basics"
+[00:09:19.553] Server  LOG     [videos] Found 10 "videos for:" "rf engineering basics"
+[00:09:19.553] Server  LOG     [videos] Searching for: "rf matching network"
+[00:09:19.553] Server  LOG     [videos] Found 10 "videos for:" "rf matching network"
+[00:09:19.554] Server  LOG     [videos] Searching for: "iot wireless tutorial"
+[00:09:19.554] Server  LOG     [videos] Found 10 "videos for:" "iot wireless tutorial"
+[00:09:19.554] Server  LOG     [videos] Searching for: "bluetooth mesh"
+[00:09:19.555] Server  LOG     [videos] Found 10 "videos for:" "bluetooth mesh"
+[00:09:19.556] Server  LOG     [videos] Searching for: "lorawan basics"
+[00:09:19.556] Server  LOG     [videos] Found 10 "videos for:" "lorawan basics"
+[00:09:19.556] Server  LOG     [videos] Searching for: "zigbee vs thread"
+[00:09:19.556] Server  LOG     [videos] Found 10 "videos for:" "zigbee vs thread"
+[00:09:19.557] Server  LOG     [videos] Total unique videos fetched: 157
+[00:09:19.557] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:09:19.560] Server  LOG     [videos] Searching for: "wireless communication fundamentals"
+[00:09:19.561] Server  LOG     [videos] Found 10 "videos for:" "wireless communication fundamentals"
+[00:09:19.561] Server  LOG     [videos] Searching for: "rf basics tutorial"
+[00:09:19.562] Server  LOG     [videos] Found 10 "videos for:" "rf basics tutorial"
+[00:09:19.562] Server  LOG     [videos] Searching for: "5G tutorial"
+[00:09:19.562] Server  LOG     [videos] Found 10 "videos for:" "5G tutorial"
+[00:09:19.562] Server  LOG     [videos] Searching for: "massive mimo"
+[00:09:19.563] Server  LOG     [videos] Found 10 "videos for:" "massive mimo"
+[00:09:19.564] Server  LOG     [videos] Searching for: "lte advanced pro"
+[00:09:19.564] Server  LOG     [videos] Found 10 "videos for:" "lte advanced pro"
+[00:09:19.565] Server  LOG     [videos] Searching for: "6g research tutorial"
+[00:09:19.566] Server  LOG     [videos] Found 10 "videos for:" "6g research tutorial"
+[00:09:19.570] Server  LOG     [videos] Searching for: "satellite communication tutorial"
+[00:09:19.570] Server  LOG     [videos] Found 10 "videos for:" "satellite communication tutorial"
+[00:09:19.571] Server  LOG     [videos] Searching for: "satellite link design"
+[00:09:19.571] Server  LOG     [videos] Found 10 "videos for:" "satellite link design"
+[00:09:19.572] Server  LOG     [videos] Searching for: "earth station design"
+[00:09:19.572] Server  LOG     [videos] Found 10 "videos for:" "earth station design"
+[00:09:19.572] Server  LOG     [videos] Searching for: "antenna design tutorial"
+[00:09:19.572] Server  LOG     [videos] Found 10 "videos for:" "antenna design tutorial"
+[00:09:19.573] Server  LOG     [videos] Searching for: "rf engineering basics"
+[00:09:19.573] Server  LOG     [videos] Found 10 "videos for:" "rf engineering basics"
+[00:09:19.574] Server  LOG     [videos] Searching for: "rf matching network"
+[00:09:19.574] Server  LOG     [videos] Found 10 "videos for:" "rf matching network"
+[00:09:19.574] Server  LOG     [videos] Searching for: "iot wireless tutorial"
+[00:09:19.574] Server  LOG     [videos] Found 10 "videos for:" "iot wireless tutorial"
+[00:09:19.575] Server  LOG     [videos] Searching for: "bluetooth mesh"
+[00:09:19.575] Server  LOG     [videos] Found 10 "videos for:" "bluetooth mesh"
+[00:09:19.575] Server  LOG     [videos] Searching for: "lorawan basics"
+[00:09:19.576] Server  LOG     [videos] Found 10 "videos for:" "lorawan basics"
+[00:09:19.577] Server  LOG     [videos] Searching for: "zigbee vs thread"
+[00:09:19.577] Server  LOG     [videos] Found 10 "videos for:" "zigbee vs thread"
+[00:09:19.577] Server  LOG     [videos] Total unique videos fetched: 157
+[00:09:19.579] Server  LOG     [videos] Searching for: "wireless communication fundamentals"
+[00:09:19.580] Server  LOG     [videos] Found 10 "videos for:" "wireless communication fundamentals"
+[00:09:19.580] Server  LOG     [videos] Searching for: "rf basics tutorial"
+[00:09:19.580] Server  LOG     [videos] Found 10 "videos for:" "rf basics tutorial"
+[00:09:19.580] Server  LOG     [videos] Searching for: "5G tutorial"
+[00:09:19.581] Server  LOG     [videos] Found 10 "videos for:" "5G tutorial"
+[00:09:19.581] Server  LOG     [videos] Searching for: "massive mimo"
+[00:09:19.581] Server  LOG     [videos] Found 10 "videos for:" "massive mimo"
+[00:09:19.581] Server  LOG     [videos] Searching for: "lte advanced pro"
+[00:09:19.581] Server  LOG     [videos] Found 10 "videos for:" "lte advanced pro"
+[00:09:19.582] Server  LOG     [videos] Searching for: "6g research tutorial"
+[00:09:19.582] Server  LOG     [videos] Found 10 "videos for:" "6g research tutorial"
+[00:09:19.583] Server  LOG     [videos] Searching for: "satellite communication tutorial"
+[00:09:19.583] Server  LOG     [videos] Found 10 "videos for:" "satellite communication tutorial"
+[00:09:19.584] Server  LOG     [videos] Searching for: "satellite link design"
+[00:09:19.584] Server  LOG     [videos] Found 10 "videos for:" "satellite link design"
+[00:09:19.585] Server  LOG     [videos] Searching for: "earth station design"
+[00:09:19.585] Server  LOG     [videos] Found 10 "videos for:" "earth station design"
+[00:09:19.586] Server  LOG     [videos] Searching for: "antenna design tutorial"
+[00:09:19.586] Server  LOG     [videos] Found 10 "videos for:" "antenna design tutorial"
+[00:09:19.587] Server  LOG     [videos] Searching for: "rf engineering basics"
+[00:09:19.587] Server  LOG     [videos] Found 10 "videos for:" "rf engineering basics"
+[00:09:19.587] Server  LOG     [videos] Searching for: "rf matching network"
+[00:09:19.588] Server  LOG     [videos] Found 10 "videos for:" "rf matching network"
+[00:09:19.588] Server  LOG     [videos] Searching for: "iot wireless tutorial"
+[00:09:19.588] Server  LOG     [videos] Found 10 "videos for:" "iot wireless tutorial"
+[00:09:19.588] Server  LOG     [videos] Searching for: "bluetooth mesh"
+[00:09:19.589] Server  LOG     [videos] Found 10 "videos for:" "bluetooth mesh"
+[00:09:19.589] Server  LOG     [videos] Searching for: "lorawan basics"
+[00:09:19.589] Server  LOG     [videos] Found 10 "videos for:" "lorawan basics"
+[00:09:19.589] Server  LOG     [videos] Searching for: "zigbee vs thread"
+[00:09:19.590] Server  LOG     [videos] Found 10 "videos for:" "zigbee vs thread"
+[00:09:19.590] Server  LOG     [videos] Total unique videos fetched: 157
+[00:09:19.614] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:19.614] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:09:19.614] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764255768307}
+[00:09:20.594] Browser ERROR   uncaughtError: TypeError: Cannot read properties of undefined (reading 'title')
+[00:09:31.208] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:31.267] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:09:31.268] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:09:31.380] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:09:31.380] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:09:31.380] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764255780094}
+[00:09:32.267] Browser ERROR   uncaughtError: TypeError: Cannot read properties of undefined (reading 'title')
+[00:14:30.830] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:14:30.897] Server  LOG      ✓ Compiled in 47ms
+[00:14:31.078] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:31.179] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:14:31.179] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:14:31.574] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:14:31.574] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:14:31.574] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764256080016}
+[00:14:32.571] Browser LOG     Professor mappedVideos preview: [{"_raw":{"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","thumbnail":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"category":{"title":"Prof. Nishant Gupta"},"id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:15:44Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"}},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","thumbnail":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)"},"category":{"title":"Prof. Nishant Gupta"},"id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:11:49Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"}},"title":"MIMO Capacity - IV (Random Channel)"},"title":"MIMO Capacity - IV (Random Channel)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","thumbnail":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)"},"category":{"title":"Prof. Nishant Gupta"},"id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:07:31Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"}},"title":"MIMO Capacity - III (With CSI)"},"title":"MIMO Capacity - III (With CSI)"}]
+[00:14:32.571] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:32.571] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:32.571] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:32.571] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:32.571] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:32.571] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:32.571] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:32.571] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:32.571] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:37.217] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:37.286] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:14:37.286] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:14:37.401] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:14:37.401] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:14:37.401] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764256086100}
+[00:14:38.340] Browser LOG     Professor mappedVideos preview: [{"_raw":{"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","thumbnail":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"category":{"title":"Prof. Nishant Gupta"},"id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:15:44Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"}},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","thumbnail":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)"},"category":{"title":"Prof. Nishant Gupta"},"id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:11:49Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"}},"title":"MIMO Capacity - IV (Random Channel)"},"title":"MIMO Capacity - IV (Random Channel)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","thumbnail":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)"},"category":{"title":"Prof. Nishant Gupta"},"id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:07:31Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"}},"title":"MIMO Capacity - III (With CSI)"},"title":"MIMO Capacity - III (With CSI)"}]
+[00:14:38.340] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:38.340] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:38.340] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:38.340] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:38.340] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:38.340] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:38.340] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:38.340] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:38.340] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:44.541] Server  LOG     [api/videos/:id] Fetching video: "undefined"
+[00:14:44.542] Server  LOG     [api/videos/:id] Total videos in cache: 157
+[00:14:44.542] Server  LOG     [api/videos/:id] Video not in cache, fetching from YouTube...
+[00:14:44.543] Server  LOG     [videos] Fetching single video: "undefined"
+[00:14:44.598] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/video/undefined color: rgb(120, 120, 120) color: inherit {"dp":"/video/[videoId]","o":"http://localhost:3000/video/undefined","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764256093306}
+[00:14:44.702] Server  LOG     [videos] Video not found: "undefined"
+[00:14:44.702] Server  ERROR   [api/videos/:id] Video not found: "undefined"
+[00:14:44.707] Server  LOG     [api/videos/:id] Fetching video: "undefined"
+[00:14:44.707] Server  LOG     [api/videos/:id] Total videos in cache: 157
+[00:14:44.707] Server  LOG     [api/videos/:id] Video not in cache, fetching from YouTube...
+[00:14:44.707] Server  LOG     [videos] Fetching single video: "undefined"
+[00:14:44.708] Server  LOG     [videos] Video not found: "undefined"
+[00:14:44.708] Server  ERROR   [api/videos/:id] Video not found: "undefined"
+[00:14:46.034] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:14:46.034] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:14:46.050] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:14:46.050] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:14:46.217] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764256094837}
+[00:14:47.047] Browser LOG     Professor mappedVideos preview: [{"_raw":{"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","thumbnail":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"category":{"title":"Prof. Nishant Gupta"},"id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:15:44Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"}},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","thumbnail":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)"},"category":{"title":"Prof. Nishant Gupta"},"id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:11:49Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"}},"title":"MIMO Capacity - IV (Random Channel)"},"title":"MIMO Capacity - IV (Random Channel)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","thumbnail":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)"},"category":{"title":"Prof. Nishant Gupta"},"id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:07:31Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"}},"title":"MIMO Capacity - III (With CSI)"},"title":"MIMO Capacity - III (With CSI)"}]
+[00:14:47.047] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:47.047] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:47.047] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:47.047] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:47.047] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:47.047] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:47.047] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:47.047] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser ERROR   Image is missing required "src" property: <img>
+[00:14:47.047] Browser LOG     Professor mappedVideos preview: [{"_raw":{"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","thumbnail":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"category":{"title":"Prof. Nishant Gupta"},"id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:15:44Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"}},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","thumbnail":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)"},"category":{"title":"Prof. Nishant Gupta"},"id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:11:49Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"}},"title":"MIMO Capacity - IV (Random Channel)"},"title":"MIMO Capacity - IV (Random Channel)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","thumbnail":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)"},"category":{"title":"Prof. Nishant Gupta"},"id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:07:31Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"}},"title":"MIMO Capacity - III (With CSI)"},"title":"MIMO Capacity - III (With CSI)"}]
+[00:15:24.669] Server  LOG     [api/videos/:id] Fetching video: "undefined"
+[00:15:24.670] Server  LOG     [api/videos/:id] Total videos in cache: 157
+[00:15:24.670] Server  LOG     [api/videos/:id] Video not in cache, fetching from YouTube...
+[00:15:24.670] Server  LOG     [videos] Fetching single video: "undefined"
+[00:15:24.670] Server  LOG     [videos] Video not found: "undefined"
+[00:15:24.671] Server  ERROR   [api/videos/:id] Video not found: "undefined"
+[00:15:24.676] Server  LOG     [api/videos/:id] Fetching video: "undefined"
+[00:15:24.677] Server  LOG     [api/videos/:id] Total videos in cache: 157
+[00:15:24.677] Server  LOG     [api/videos/:id] Video not in cache, fetching from YouTube...
+[00:15:24.677] Server  LOG     [videos] Fetching single video: "undefined"
+[00:15:24.677] Server  LOG     [videos] Video not found: "undefined"
+[00:15:24.677] Server  ERROR   [api/videos/:id] Video not found: "undefined"
+[00:15:24.765] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/video/undefined color: rgb(120, 120, 120) color: inherit {"dp":"/video/[videoId]","o":"http://localhost:3000/video/undefined","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764256133472}
+[00:15:26.346] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:15:26.346] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:15:26.389] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:15:26.389] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:15:26.530] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764256135144}
+[00:15:27.390] Browser LOG     Professor mappedVideos preview: [{"_raw":{"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","thumbnail":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"category":{"title":"Prof. Nishant Gupta"},"id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:15:44Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"}},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","thumbnail":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)"},"category":{"title":"Prof. Nishant Gupta"},"id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:11:49Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"}},"title":"MIMO Capacity - IV (Random Channel)"},"title":"MIMO Capacity - IV (Random Channel)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","thumbnail":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)"},"category":{"title":"Prof. Nishant Gupta"},"id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:07:31Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"}},"title":"MIMO Capacity - III (With CSI)"},"title":"MIMO Capacity - III (With CSI)"}]
+[00:15:27.390] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:27.390] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:27.390] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:27.390] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:27.390] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:27.390] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:27.390] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:27.390] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.390] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:27.524] Browser LOG     Professor mappedVideos preview: [{"_raw":{"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","thumbnail":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"category":{"title":"Prof. Nishant Gupta"},"id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:15:44Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"}},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","thumbnail":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)"},"category":{"title":"Prof. Nishant Gupta"},"id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:11:49Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"}},"title":"MIMO Capacity - IV (Random Channel)"},"title":"MIMO Capacity - IV (Random Channel)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","thumbnail":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)"},"category":{"title":"Prof. Nishant Gupta"},"id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:07:31Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"}},"title":"MIMO Capacity - III (With CSI)"},"title":"MIMO Capacity - III (With CSI)"}]
+[00:15:27.787] Server  LOG     [api/videos/:id] Fetching video: "undefined"
+[00:15:27.787] Server  LOG     [api/videos/:id] Total videos in cache: 157
+[00:15:27.787] Server  LOG     [api/videos/:id] Video not in cache, fetching from YouTube...
+[00:15:27.788] Server  LOG     [videos] Fetching single video: "undefined"
+[00:15:27.788] Server  LOG     [videos] Video not found: "undefined"
+[00:15:27.788] Server  ERROR   [api/videos/:id] Video not found: "undefined"
+[00:15:27.793] Server  LOG     [api/videos/:id] Fetching video: "undefined"
+[00:15:27.793] Server  LOG     [api/videos/:id] Total videos in cache: 157
+[00:15:27.793] Server  LOG     [api/videos/:id] Video not in cache, fetching from YouTube...
+[00:15:27.793] Server  LOG     [videos] Fetching single video: "undefined"
+[00:15:27.793] Server  LOG     [videos] Video not found: "undefined"
+[00:15:27.793] Server  ERROR   [api/videos/:id] Video not found: "undefined"
+[00:15:27.883] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/video/undefined color: rgb(120, 120, 120) color: inherit {"dp":"/video/[videoId]","o":"http://localhost:3000/video/undefined","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764256136590}
+[00:15:32.385] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:15:32.385] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:15:32.410] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:15:32.410] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:15:32.532] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764256141186}
+[00:15:33.360] Browser LOG     Professor mappedVideos preview: [{"_raw":{"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","thumbnail":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"category":{"title":"Prof. Nishant Gupta"},"id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:15:44Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"}},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","thumbnail":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)"},"category":{"title":"Prof. Nishant Gupta"},"id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:11:49Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"}},"title":"MIMO Capacity - IV (Random Channel)"},"title":"MIMO Capacity - IV (Random Channel)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","thumbnail":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)"},"category":{"title":"Prof. Nishant Gupta"},"id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:07:31Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"}},"title":"MIMO Capacity - III (With CSI)"},"title":"MIMO Capacity - III (With CSI)"}]
+[00:15:33.360] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:33.360] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:33.360] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:33.360] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:33.360] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:33.360] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:33.360] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:33.360] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.360] Browser ERROR   Image is missing required "src" property: <img>
+[00:15:33.541] Browser LOG     Professor mappedVideos preview: [{"_raw":{"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","thumbnail":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"category":{"title":"Prof. Nishant Gupta"},"id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:15:44Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"}},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","thumbnail":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)"},"category":{"title":"Prof. Nishant Gupta"},"id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:11:49Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"}},"title":"MIMO Capacity - IV (Random Channel)"},"title":"MIMO Capacity - IV (Random Channel)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","thumbnail":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)"},"category":{"title":"Prof. Nishant Gupta"},"id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:07:31Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"}},"title":"MIMO Capacity - III (With CSI)"},"title":"MIMO Capacity - III (With CSI)"}]
+[00:17:01.845] Server  LOG      ✓ Compiled in 26ms
+[00:17:07.009] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:07.065] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:17:07.066] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:17:07.187] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:17:07.187] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:17:07.187] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764256235887}
+[00:17:07.910] Browser LOG     Professor mappedVideos preview: [{"_raw":{"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","thumbnail":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"category":{"title":"Prof. Nishant Gupta"},"id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:15:44Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"}},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"statistics":{"likeCount":"0","viewCount":"0"},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","thumbnail":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)"},"category":{"title":"Prof. Nishant Gupta"},"id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:11:49Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"}},"title":"MIMO Capacity - IV (Random Channel)"},"statistics":{"likeCount":"0","viewCount":"0"},"title":"MIMO Capacity - IV (Random Channel)"},{"_raw":{"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","thumbnail":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)"},"category":{"title":"Prof. Nishant Gupta"},"id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:07:31Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"}},"title":"MIMO Capacity - III (With CSI)"},"statistics":{"likeCount":"0","viewCount":"0"},"title":"MIMO Capacity - III (With CSI)"}]
+[00:17:07.910] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:17:07.910] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:17:07.910] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:17:07.910] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:17:07.910] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:17:07.910] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:17:07.910] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:17:07.910] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:17:07.910] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:03.732] Server  LOG      ✓ Compiled in 32ms
+[00:20:04.572] Browser ERROR   Each child in a list should have a unique "key" prop.%s%s See https://react.dev/link/warning-keys for more information. 
+
+Check the render method of `ProfessorSection`. 
+[00:20:04.572] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:20:04.572] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:20:04.572] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:20:04.572] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:20:04.572] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:20:04.572] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:20:04.572] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:20:04.572] Browser ERROR   An empty string ("") was passed to the %s attribute. This may cause the browser to download the whole page again over the network. To fix this, either do not render the element at all or pass null to %s instead of an empty string. src src
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:04.572] Browser ERROR   Image is missing required "src" property: <img>
+[00:20:09.209] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:09.280] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:20:09.280] Server  LOG     [api/videos] Fetched 157 "videos"
+[00:20:09.409] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:20:09.409] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:20:09.409] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764256418106}
+[00:20:10.200] Browser LOG     Professor mappedVideos preview: [{"_raw":{"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","thumbnail":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"category":{"title":"Prof. Nishant Gupta"},"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","likes":0,"snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:15:44Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"}},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"thumbnailUrl":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)","videoId":"NF-KXZ5F0S0","views":0},{"_raw":{"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","thumbnail":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)"},"category":{"title":"Prof. Nishant Gupta"},"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","likes":0,"snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:11:49Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"}},"title":"MIMO Capacity - IV (Random Channel)"},"thumbnailUrl":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)","videoId":"h9bY9g_g574","views":0},{"_raw":{"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","thumbnail":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)"},"category":{"title":"Prof. Nishant Gupta"},"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","likes":0,"snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:07:31Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"}},"title":"MIMO Capacity - III (With CSI)"},"thumbnailUrl":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)","videoId":"j1fpldk0lFE","views":0}]
+[00:20:10.319] Browser WARN    Image with src "https://i.ytimg.com/vi/8gCL4H5egb0/mqdefault.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:20:14.483] Server  LOG     [api/videos/:id] Fetching video: "NF-KXZ5F0S0"
+[00:20:14.483] Server  LOG     [api/videos/:id] Total videos in cache: 157
+[00:20:14.483] Server  LOG     [api/videos/:id] Video not in cache, fetching from YouTube...
+[00:20:14.483] Server  LOG     [videos] Fetching single video: "NF-KXZ5F0S0"
+[00:20:14.573] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/video/NF-KXZ5F0S0 color: rgb(120, 120, 120) color: inherit {"dp":"/video/[videoId]","o":"http://localhost:3000/video/NF-KXZ5F0S0","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764256423273}
+[00:20:14.641] Server  LOG     [videos] Successfully fetched video: "MIMO Capacity - V (Spatial Multiplexing Gain)"
+[00:20:14.641] Server  LOG     [api/videos/:id] Video fetched from YouTube: "MIMO Capacity - V (Spatial Multiplexing Gain)"
+[00:20:14.698] Server  ERROR   [api/videos/:id] error TypeError: Cannot read properties of undefined (reading 'videoId')
+[00:20:14.706] Server  LOG     [api/videos/:id] Fetching video: "NF-KXZ5F0S0"
+[00:20:14.706] Server  LOG     [api/videos/:id] Total videos in cache: 158
+[00:20:14.706] Server  LOG     [api/videos/:id] Video found in cache: "MIMO Capacity - V (Spatial Multiplexing Gain)"
+[00:20:16.859] Browser LOG     [video] Auto-generating summary for video: NF-KXZ5F0S0
+[00:20:16.859] Browser LOG     [video] Requesting summary generation for: NF-KXZ5F0S0
+[00:20:17.244] Server  LOG     [API] Received summary request for videoId: "NF-KXZ5F0S0"
+[00:20:17.245] Server  LOG     [API] Summary generation requested for video: "NF-KXZ5F0S0"
+[00:20:17.251] Server  LOG     [api/videos/:id] Fetching video: "NF-KXZ5F0S0"
+[00:20:17.251] Server  LOG     [api/videos/:id] Total videos in cache: 158
+[00:20:17.251] Server  LOG     [api/videos/:id] Video found in cache: "MIMO Capacity - V (Spatial Multiplexing Gain)"
+[00:20:17.253] Server  LOG     [API] Video fetch response status: 200
+[00:20:17.253] Server  LOG     [API] Video data received: {}
+[00:20:17.253] Server  LOG     [API] Generating summary for: {}
+[00:20:17.253] Server  LOG     [summarizer] ========== Starting summary generation ==========
+[00:20:17.253] Server  LOG     [summarizer] Video ID: "NF-KXZ5F0S0"
+[00:20:17.253] Server  LOG     [summarizer] API Key present: true
+[00:20:17.254] Server  LOG     [summarizer] Fetching transcript for video: "NF-KXZ5F0S0"
+[00:20:17.254] Server  LOG     [summarizer] Attempting to fetch transcript (lang: en)...
+[00:20:18.564] Server  LOG     [summarizer] Transcript fetched successfully, segments: 0
+[00:20:18.565] Server  LOG     [summarizer] No transcript available, using description as fallback
+[00:20:18.565] Server  LOG     [summarizer] Content to summarize, length: 45
+[00:20:18.566] Server  LOG     [summarizer] Calling Groq API...
+[00:20:18.566] Server  LOG     [summarizer] Starting Groq API call...
+[00:20:18.567] Server  LOG     [summarizer] Model: "llama-3.3-70b-versatile"
+[00:20:18.567] Server  LOG     [summarizer] ===== Attempt 1/2 =====
+[00:20:19.263] Server  LOG     [summarizer] ✅ API request completed in 696ms
+[00:20:19.264] Server  LOG     [summarizer] Response status: 200
+[00:20:19.266] Server  LOG     [summarizer] Response received, parsing...
+[00:20:19.267] Server  LOG     [summarizer] ✅ Successfully extracted text from response
+[00:20:19.267] Server  LOG     [summarizer] Received response from Groq, parsing...
+[00:20:19.275] Server  LOG     [API] ✅ Summary generated successfully
+[00:20:19.288] Server  LOG     [api/videos/:id] Fetching video: "NF-KXZ5F0S0"
+[00:20:19.288] Server  LOG     [api/videos/:id] Total videos in cache: 158
+[00:20:19.289] Server  LOG     [api/videos/:id] Video found in cache: "MIMO Capacity - V (Spatial Multiplexing Gain)"
+[00:20:19.392] Browser LOG     [video] Response status: 200
+[00:20:19.392] Browser LOG     [video] Response data: {"message":"Summary generated successfully","success":true,"summary":{"autoGenerated":true,"contentType":"tutorial","detectedLanguage":"en","difficulty":"intermediate","durationBucket":"30-60","durationSeconds":1200,"equations":[],"fiveLineSummary":["The video discusses MIMO capacity and spatial multiplexing gain.","MIMO systems use multiple antennas to improve communication performance.","Spatial multiplexing gain is a key concept in MIMO systems, allowing for increased data rates.","The video explains how spatial multiplexing gain is achieved through the use of multiple antennas.","The speaker provides examples and illustrations to help explain the concept of spatial multiplexing gain."],"importantTerms":["MIMO","Spatial Multiplexing"],"keyConcepts":["MIMO","Spatial Multiplexing Gain","Multiple Antennas","Data Rates"],"lastUpdatedAt":"2025-11-27T15:13:48.072Z","topicTags":["Wireless Communications","MIMO Systems"],"transcriptHash":"0ba856da127fe252986eb97ae4e40429fd0192a665ab3b696a114425e957a6f0","videoId":"NF-KXZ5F0S0"}}
+[00:20:19.392] Browser LOG     [video] Summary generated successfully
+[00:20:19.392] Browser LOG     [video] Video data refreshed with summary
+[00:20:19.392] Browser LOG     [video] Summary generated successfully
+[00:20:31.231] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:20:31.231] Server  LOG     [api/videos] Fetched 158 "videos"
+[00:20:31.247] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:20:31.247] Server  LOG     [api/videos] Fetched 158 "videos"
+[00:20:31.363] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764256440003}
+[00:20:32.158] Browser LOG     Professor mappedVideos preview: [{"_raw":{"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","thumbnail":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"category":{"title":"Prof. Nishant Gupta"},"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","likes":0,"snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:15:44Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"}},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"thumbnailUrl":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)","videoId":"NF-KXZ5F0S0","views":0},{"_raw":{"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","thumbnail":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)"},"category":{"title":"Prof. Nishant Gupta"},"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","likes":0,"snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:11:49Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"}},"title":"MIMO Capacity - IV (Random Channel)"},"thumbnailUrl":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)","videoId":"h9bY9g_g574","views":0},{"_raw":{"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","thumbnail":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)"},"category":{"title":"Prof. Nishant Gupta"},"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","likes":0,"snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:07:31Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"}},"title":"MIMO Capacity - III (With CSI)"},"thumbnailUrl":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)","videoId":"j1fpldk0lFE","views":0}]
+[00:20:32.374] Browser LOG     Professor mappedVideos preview: [{"_raw":{"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","thumbnail":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"category":{"title":"Prof. Nishant Gupta"},"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","likes":0,"snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:15:44Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"}},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"thumbnailUrl":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)","videoId":"NF-KXZ5F0S0","views":0},{"_raw":{"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","thumbnail":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)"},"category":{"title":"Prof. Nishant Gupta"},"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","likes":0,"snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:11:49Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"}},"title":"MIMO Capacity - IV (Random Channel)"},"thumbnailUrl":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)","videoId":"h9bY9g_g574","views":0},{"_raw":{"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","thumbnail":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)"},"category":{"title":"Prof. Nishant Gupta"},"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","likes":0,"snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:07:31Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"}},"title":"MIMO Capacity - III (With CSI)"},"thumbnailUrl":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)","videoId":"j1fpldk0lFE","views":0}]
+[00:21:12.292] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:21:12.334] Server  LOG     [api/videos] Fetching videos, refresh: false
+[00:21:12.334] Server  LOG     [api/videos] Fetched 158 "videos"
+[00:21:12.470] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:21:12.470] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:21:12.470] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1764256481151}
+[00:21:13.295] Browser LOG     Professor mappedVideos preview: [{"_raw":{"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","publishedAt":"2025-11-19T14:15:44Z","thumbnail":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"category":{"title":"Prof. Nishant Gupta"},"channelTitle":"Wireless Visionaries","id":"NF-KXZ5F0S0","likes":0,"snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:15:44Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg"}},"title":"MIMO Capacity - V (Spatial Multiplexing Gain)"},"thumbnailUrl":"https://i.ytimg.com/vi/NF-KXZ5F0S0/mqdefault.jpg","title":"MIMO Capacity - V (Spatial Multiplexing Gain)","videoId":"NF-KXZ5F0S0","views":0},{"_raw":{"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","publishedAt":"2025-11-19T14:11:49Z","thumbnail":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)"},"category":{"title":"Prof. Nishant Gupta"},"channelTitle":"Wireless Visionaries","id":"h9bY9g_g574","likes":0,"snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:11:49Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg"}},"title":"MIMO Capacity - IV (Random Channel)"},"thumbnailUrl":"https://i.ytimg.com/vi/h9bY9g_g574/mqdefault.jpg","title":"MIMO Capacity - IV (Random Channel)","videoId":"h9bY9g_g574","views":0},{"_raw":{"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","publishedAt":"2025-11-19T14:07:31Z","thumbnail":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)"},"category":{"title":"Prof. Nishant Gupta"},"channelTitle":"Wireless Visionaries","id":"j1fpldk0lFE","likes":0,"snippet":{"channelTitle":"Wireless Visionaries","description":"","publishedAt":"2025-11-19T14:07:31Z","thumbnails":{"default":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"},"medium":{"url":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg"}},"title":"MIMO Capacity - III (With CSI)"},"thumbnailUrl":"https://i.ytimg.com/vi/j1fpldk0lFE/mqdefault.jpg","title":"MIMO Capacity - III (With CSI)","videoId":"j1fpldk0lFE","views":0}]

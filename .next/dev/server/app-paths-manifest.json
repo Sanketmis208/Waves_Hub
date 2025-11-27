@@ -1,0 +1,11 @@
+{
+  "/api/notes/route": "app/api/notes/route.js",
+  "/api/professor/route": "app/api/professor/route.js",
+  "/api/top/all/route": "app/api/top/all/route.js",
+  "/api/top/week/route": "app/api/top/week/route.js",
+  "/api/videos/[videoId]/route": "app/api/videos/[videoId]/route.js",
+  "/api/videos/[videoId]/summaries/route": "app/api/videos/[videoId]/summaries/route.js",
+  "/api/videos/route": "app/api/videos/route.js",
+  "/page": "app/page.js",
+  "/video/[videoId]/page": "app/video/[videoId]/page.js"
+}

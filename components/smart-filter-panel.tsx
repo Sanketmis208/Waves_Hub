@@ -1,8 +1,7 @@
 'use client'
 
-import { useMemo } from 'react'
-import { Filter } from 'lucide-react'
-import { Button } from '@/components/ui/button'
+import { useState } from 'react'
+import { Sliders, ChevronDown, X, Filter } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { cn } from '@/lib/utils'
 
@@ -16,53 +15,55 @@ export interface SmartFilterState {
 
 interface SmartFilterPanelProps {
   value: SmartFilterState
-  onChange: (value: SmartFilterState) => void
+  onChange: (filters: SmartFilterState) => void
 }
 
-const difficultyOptions = [
-  { value: 'beginner', label: 'Beginner' },
-  { value: 'intermediate', label: 'Intermediate' },
-  { value: 'expert', label: 'Expert' },
-]
+const FILTERS = {
+  difficulty: ['Beginner', 'Intermediate', 'Expert'],
+  duration: ['< 10 min', '10-30 min', '30-60 min', '> 1 hour'],
+  contentType: ['Tutorial', 'Lecture', 'Simulation', 'Exam Prep', 'Interview'],
+  language: ['EN', 'ES', 'HI', 'ZH', 'JA'],
+  tags: ['Mimo', 'Beamforming', 'Ofdm', 'Iot', 'Ble', 'Lorawan', 'Nb-Iot', 'Zigbee', 'Satellite', 'Mmwave'],
+}
 
-const durationOptions = [
-  { value: '<10', label: '< 10 min' },
-  { value: '10-30', label: '10-30 min' },
-  { value: '30-60', label: '30-60 min' },
-  { value: '>60', label: '> 1 hour' },
-]
-
-const contentTypeOptions = [
-  { value: 'tutorial', label: 'Tutorial' },
-  { value: 'lecture', label: 'Lecture' },
-  { value: 'simulation', label: 'Simulation' },
-  { value: 'exam', label: 'Exam Prep' },
-  { value: 'interview', label: 'Interview' },
-]
-
-const tagOptions = ['mimo', 'beamforming', 'ofdm', 'iot', 'ble', 'lorawan', 'nb-iot', 'zigbee', 'satellite', 'mmwave']
-
-const languages = ['en', 'es', 'hi', 'zh', 'ja']
+const FILTER_LABELS = {
+  difficulty: 'Difficulty',
+  duration: 'Duration',
+  contentType: 'Content Type',
+  language: 'Language',
+  tags: 'Concept Tags',
+}
 
 export function SmartFilterPanel({ value, onChange }: SmartFilterPanelProps) {
-  const activeFilterCount = useMemo(() => {
-    return Object.values(value).reduce((acc, arr) => acc + arr.length, 0)
-  }, [value])
+  const [isOpen, setIsOpen] = useState(false)
+  const [openSections, setOpenSections] = useState<Record<string, boolean>>({
+    difficulty: true,
+    duration: false,
+    contentType: false,
+    language: false,
+    tags: false,
+  })
 
-  const toggle = (category: keyof SmartFilterState, option: string) => {
-    const current = new Set(value[category])
-    if (current.has(option)) {
-      current.delete(option)
-    } else {
-      current.add(option)
-    }
+  const toggleSection = (section: string) => {
+    setOpenSections(prev => ({
+      ...prev,
+      [section]: !prev[section],
+    }))
+  }
+
+  const toggleFilter = (category: keyof SmartFilterState, item: string) => {
+    const currentValues = value[category]
+    const newValues = currentValues.includes(item)
+      ? currentValues.filter(v => v !== item)
+      : [...currentValues, item]
+    
     onChange({
       ...value,
-      [category]: Array.from(current),
+      [category]: newValues,
     })
   }
 
-  const clearAll = () =>
+  const clearAll = () => {
     onChange({
       difficulty: [],
       duration: [],
@@ -70,101 +71,175 @@ export function SmartFilterPanel({ value, onChange }: SmartFilterPanelProps) {
       contentType: [],
       tags: [],
     })
+  }
+
+  const getTotalActiveFilters = () => {
+    return Object.values(value).reduce((acc, arr) => acc + arr.length, 0)
+  }
+
+  const activeCount = getTotalActiveFilters()
 
   return (
-    <div className="rounded-3xl border border-border/70 bg-card/60 p-5 shadow-sm">
-      <div className="flex flex-wrap items-center justify-between gap-4">
-        <div className="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-muted-foreground">
-          <Filter className="h-4 w-4 text-primary" />
-          Smart filters
-          {activeFilterCount > 0 && (
-            <Badge className="rounded-full bg-primary/10 px-2 py-0.5 text-xs font-semibold text-primary">
-              {activeFilterCount}
-            </Badge>
+    <div className="relative">
+      {/* Dropdown Trigger Button */}
+      <button
+        onClick={() => setIsOpen(!isOpen)}
+        className="group flex w-full items-center justify-between gap-3 rounded-2xl border border-border/80 bg-card px-6 py-4 shadow-sm transition-all hover:border-primary/50 hover:shadow-md"
+      >
+        <div className="flex items-center gap-3">
+          <div className="rounded-full bg-primary/10 p-2">
+            <Sliders className="h-4 w-4 text-primary" />
+          </div>
+          <div className="text-left">
+            <div className="flex items-center gap-2">
+              <span className="font-semibold text-foreground">Smart Filters</span>
+              {activeCount > 0 && (
+                <Badge variant="secondary" className="rounded-full bg-primary/20 text-primary">
+                  {activeCount} active
+                </Badge>
+              )}
+            </div>
+            <p className="text-sm text-muted-foreground">
+              {activeCount === 0 ? 'Filter by difficulty, duration, and more' : `${activeCount} filter${activeCount > 1 ? 's' : ''} applied`}
+            </p>
+          </div>
+        </div>
+        <ChevronDown
+          className={cn(
+            'h-5 w-5 text-muted-foreground transition-transform duration-200',
+            isOpen && 'rotate-180'
+          )}
+        />
+      </button>
+
+      {/* Active Filters Preview (Outside Dropdown) */}
+      {activeCount > 0 && !isOpen && (
+        <div className="mt-3 flex flex-wrap gap-2">
+          {Object.entries(value).map(([category, items]) =>
+            items.map(item => (
+              <Badge
+                key={`${category}-${item}`}
+                variant="secondary"
+                className="gap-1.5 rounded-full border border-border/60 bg-muted/50 px-3 py-1 text-xs font-medium"
+              >
+                <span className="text-muted-foreground">{FILTER_LABELS[category as keyof SmartFilterState]}:</span>
+                <span className="text-foreground">{item}</span>
+                <button
+                  onClick={(e) => {
+                    e.stopPropagation()
+                    toggleFilter(category as keyof SmartFilterState, item)
+                  }}
+                  className="ml-1 rounded-full hover:bg-destructive/20"
+                >
+                  <X className="h-3 w-3" />
+                </button>
+              </Badge>
+            ))
           )}
         </div>
-        <Button variant="ghost" size="sm" onClick={clearAll} className="text-xs text-muted-foreground hover:text-foreground">
-          Clear all
-        </Button>
-      </div>
+      )}
 
-      <div className="mt-5 grid gap-4 md:grid-cols-2">
-        <FilterGroup title="Difficulty" options={difficultyOptions} value={value.difficulty} onToggle={option => toggle('difficulty', option)} />
-        <FilterGroup title="Duration" options={durationOptions} value={value.duration} onToggle={option => toggle('duration', option)} />
-        <FilterGroup title="Content Type" options={contentTypeOptions} value={value.contentType} onToggle={option => toggle('contentType', option)} />
-
-        <div className="space-y-3 rounded-2xl border border-border/60 p-4">
-          <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">Language</p>
-          <div className="flex flex-wrap gap-2">
-            {languages.map(lang => (
+      {/* Dropdown Content */}
+      {isOpen && (
+        <div className="absolute left-0 right-0 top-full z-50 mt-2 max-h-[600px] overflow-y-auto rounded-2xl border border-border/80 bg-card shadow-xl">
+          {/* Header */}
+          <div className="sticky top-0 z-10 flex items-center justify-between border-b border-border/60 bg-card/95 px-6 py-4 backdrop-blur-sm">
+            <div className="flex items-center gap-2">
+              <Filter className="h-4 w-4 text-primary" />
+              <span className="font-semibold text-foreground">Filter Options</span>
+              {activeCount > 0 && (
+                <Badge variant="secondary" className="rounded-full bg-primary/20 text-primary">
+                  {activeCount}
+                </Badge>
+              )}
+            </div>
+            {activeCount > 0 && (
               <button
-                key={lang}
-                onClick={() => toggle('language', lang)}
-                className={cn(
-                  'rounded-full border px-3 py-1 text-xs font-semibold uppercase tracking-wide transition-all',
-                  value.language.includes(lang)
-                    ? 'border-primary bg-primary/10 text-primary shadow-sm'
-                    : 'border-border text-muted-foreground hover:border-primary/40',
-                )}
+                onClick={clearAll}
+                className="text-sm font-medium text-destructive transition-colors hover:text-destructive/80"
               >
-                {lang}
+                Clear all
               </button>
-            ))}
-          </div>
-        </div>
-
-        <div className="space-y-3 rounded-2xl border border-border/60 p-4 md:col-span-2">
-          <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">Concept tags</p>
-          <div className="flex flex-wrap gap-2">
-            {tagOptions.map(tag => (
-              <button
-                key={tag}
-                onClick={() => toggle('tags', tag)}
-                className={cn(
-                  'rounded-full border px-3 py-1 text-xs font-semibold capitalize transition-all',
-                  value.tags.includes(tag)
-                    ? 'border-primary bg-primary text-primary-foreground shadow-md'
-                    : 'border-border text-muted-foreground hover:border-primary/40',
-                )}
-              >
-                {tag}
-              </button>
-            ))}
-          </div>
-        </div>
-      </div>
-    </div>
-  )
-}
-
-interface FilterGroupProps {
-  title: string
-  options: { value: string; label: string }[]
-  value: string[]
-  onToggle: (value: string) => void
-}
-
-function FilterGroup({ title, options, value, onToggle }: FilterGroupProps) {
-  return (
-    <div className="space-y-3 rounded-2xl border border-border/60 p-4">
-      <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{title}</p>
-      <div className="flex flex-wrap gap-2">
-        {options.map(option => (
-          <button
-            key={option.value}
-            onClick={() => onToggle(option.value)}
-            className={cn(
-              'rounded-full border px-3 py-1 text-xs font-semibold transition-all',
-              value.includes(option.value)
-                ? 'border-primary bg-primary text-primary-foreground shadow-md'
-                : 'border-border text-muted-foreground hover:border-primary/40',
             )}
-          >
-            {option.label}
-          </button>
-        ))}
-      </div>
+          </div>
+
+          {/* Filter Sections */}
+          <div className="divide-y divide-border/60">
+            {Object.entries(FILTERS).map(([category, items]) => (
+              <div key={category} className="px-6 py-4">
+                {/* Section Header */}
+                <button
+                  onClick={() => toggleSection(category)}
+                  className="flex w-full items-center justify-between text-left"
+                >
+                  <div className="flex items-center gap-2">
+                    <span className="font-semibold text-foreground">
+                      {FILTER_LABELS[category as keyof SmartFilterState]}
+                    </span>
+                    {value[category as keyof SmartFilterState].length > 0 && (
+                      <Badge variant="secondary" className="rounded-full bg-primary/10 text-primary">
+                        {value[category as keyof SmartFilterState].length}
+                      </Badge>
+                    )}
+                  </div>
+                  <ChevronDown
+                    className={cn(
+                      'h-4 w-4 text-muted-foreground transition-transform duration-200',
+                      openSections[category] && 'rotate-180'
+                    )}
+                  />
+                </button>
+
+                {/* Filter Items */}
+                {openSections[category] && (
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {items.map(item => {
+                      const isActive = value[category as keyof SmartFilterState].includes(item)
+                      return (
+                        <button
+                          key={item}
+                          onClick={() => toggleFilter(category as keyof SmartFilterState, item)}
+                          className={cn(
+                            'rounded-full border px-4 py-2 text-sm font-medium transition-all',
+                            isActive
+                              ? 'border-primary bg-primary text-primary-foreground shadow-md shadow-primary/20'
+                              : 'border-border/80 bg-muted/50 text-muted-foreground hover:border-primary/50 hover:bg-muted hover:text-foreground'
+                          )}
+                        >
+                          {item}
+                        </button>
+                      )
+                    })}
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+
+          {/* Footer */}
+          <div className="sticky bottom-0 border-t border-border/60 bg-card/95 px-6 py-4 backdrop-blur-sm">
+            <div className="flex items-center justify-between gap-4">
+              <p className="text-sm text-muted-foreground">
+                {activeCount === 0 ? 'No filters applied' : `${activeCount} filter${activeCount > 1 ? 's' : ''} active`}
+              </p>
+              <button
+                onClick={() => setIsOpen(false)}
+                className="rounded-full bg-primary px-6 py-2 text-sm font-semibold text-primary-foreground shadow-lg transition-all hover:bg-primary/90 hover:shadow-xl"
+              >
+                Apply Filters
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Backdrop */}
+      {isOpen && (
+        <div
+          className="fixed inset-0 z-40 bg-black/20 backdrop-blur-sm"
+          onClick={() => setIsOpen(false)}
+        />
+      )}
     </div>
   )
 }
-

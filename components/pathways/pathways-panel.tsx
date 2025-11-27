@@ -168,4 +168,3 @@ function nextStatusLabel(status: ProgressStatus) {
   if (status === 'in-progress') return 'Complete'
   return 'Reset'
 }
-

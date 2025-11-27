@@ -30,4 +30,3 @@ export async function GET(_request: Request, context: RouteContext) {
     return NextResponse.json({ error: error.message ?? 'Failed to load pathway' }, { status: 500 })
   }
 }
-
